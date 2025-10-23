@@ -4,7 +4,7 @@
     "": {
       "name": "blink-agent-2",
       "dependencies": {
-        "@notionhq/client": "^5.3.0",
+        "@notionhq/client": "latest",
       },
       "devDependencies": {
         "@ai-sdk/anthropic": "latest",
